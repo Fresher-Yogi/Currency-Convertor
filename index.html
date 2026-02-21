@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Currency Convertor </title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+<body>
+
+    <h1> Currency Convertor </h1>
+
+    <div class="container">
+
+        <div class="main">
+            <div>
+                <label for="">Enter the Quantity</label>
+                <input type="text" value="100" placeholder="Enter the Quantity">
+            </div>
+
+            <p> from </p>
+            <div class="dropdown" id="dropdown1">
+                <img id="img1" src="https://flagsapi.com/CH/flat/64.png">
+
+
+                <select name="from" id="select1">
+                   
+                </select>
+            </div>
+
+
+            <i class="fa-solid fa-retweet" style="color: rgb(5, 141, 248);"></i>
+
+
+            <p> to </p>
+            <div class="dropdown" id="dropdown2">
+                <img id="img2" src="https://flagsapi.com/IN/flat/64.png">
+
+
+
+                <select name="to" id="select2">
+                 
+                </select>
+            </div>
+
+
+
+            <div class="info">
+                <p>Current Market Rate </p>
+                <p id="Rate">1 CHF = 90 INR </p>
+
+            </div>
+
+            <button> Get Exchange Rate </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="app.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
